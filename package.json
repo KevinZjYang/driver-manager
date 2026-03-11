@@ -1,0 +1,32 @@
+{
+  "name": "driver-manager",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "bump": "node scripts/bump-version.mjs",
+    "tauri:dev": "set \"PATH=C:\\Program Files\\Rust stable MSVC 1.93\\bin;%PATH%\" && tauri dev",
+    "tauri": "set \"PATH=C:\\Program Files\\Rust stable MSVC 1.93\\bin;%PATH%\" && npm run bump && tauri build"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.6.0",
+    "@tauri-apps/plugin-fs": "^2.4.5",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-shell": "^2",
+    "docx": "^9.6.1",
+    "element-plus": "^2.13.2",
+    "file-saver": "^2.0.5",
+    "vue": "^3.5.13",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.3"
+  }
+}

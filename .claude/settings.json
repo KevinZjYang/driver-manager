@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd //c \"taskkill /PID 25960 /F\")",
+      "Bash(cmd //c \"taskkill /PID 18760 /F\")",
+      "Bash(set \"PATH=C:\\\\Program Files\\\\Rust stable MSVC 1.93\\\\bin;%PATH%\")",
+      "Bash(tauri build:*)"
+    ],
+    "additionalDirectories": [
+      "d:\\Github"
+    ]
+  }
+}

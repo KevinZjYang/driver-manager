@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Bash(netstat -ano)",
+      "Bash(cmd //c \"taskkill /PID 28328 /F\")",
+      "mcp__MiniMax__understand_image",
+      "Read(//c/Users/yzj03/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\yzj03\\.claude"
+    ]
+  }
+}

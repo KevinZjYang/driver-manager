@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "MiniMax": {
+      "command": "uvx",
+      "args": ["minimax-coding-plan-mcp", "-y"],
+      "env": {
+        "MINIMAX_API_KEY": "sk-cp-2lAK4ldRHHxhLlWlE-sDnZTVrsnAl4yY5Dk1I4FZDE3d5uS0BnIx5Iquq5L4m6hiMdNbYttJ77NyAz0OX52HxfS9MxGFUMCLD7po1XoIdgDhlolUfJdjis4",
+        "MINIMAX_API_HOST": "https://api.minimaxi.com"
+      }
+    }
+  }
+}
